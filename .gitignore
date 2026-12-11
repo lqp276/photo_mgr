@@ -1,0 +1,14 @@
+# Android / Gradle build artifacts
+android/.gradle/
+android/build/
+android/app/build/
+
+# Local SDK path & signing material (never commit)
+android/local.properties
+*.keystore
+*.jks
+
+# IDE / OS noise
+.idea/
+*.iml
+.DS_Store
